@@ -1,0 +1,854 @@
+{
+    "words": [
+        {
+            "id": 1,
+            "term": "in advance",
+            "meaning_ja": "前もって"
+        },
+        {
+            "id": 2,
+            "term": "by accident",
+            "meaning_ja": "偶然に"
+        },
+        {
+            "id": 3,
+            "term": "out of order",
+            "meaning_ja": "故障して"
+        },
+        {
+            "id": 4,
+            "term": "on purpose",
+            "meaning_ja": "わざと"
+        },
+        {
+            "id": 5,
+            "term": "for good",
+            "meaning_ja": "永久に"
+        },
+        {
+            "id": 6,
+            "term": "for nothing",
+            "meaning_ja": "無料で、無駄に"
+        },
+        {
+            "id": 7,
+            "term": "for oneself",
+            "meaning_ja": "自分で、自分のために"
+        },
+        {
+            "id": 8,
+            "term": "by oneself",
+            "meaning_ja": "ひとりで"
+        },
+        {
+            "id": 9,
+            "term": "in person",
+            "meaning_ja": "本人が直接"
+        },
+        {
+            "id": 10,
+            "term": "on the whole",
+            "meaning_ja": "全体的に見て"
+        },
+        {
+            "id": 11,
+            "term": "in general",
+            "meaning_ja": "一般的に"
+        },
+        {
+            "id": 12,
+            "term": "as a rule",
+            "meaning_ja": "概して"
+        },
+        {
+            "id": 13,
+            "term": "above all",
+            "meaning_ja": "何より"
+        },
+        {
+            "id": 14,
+            "term": "after all",
+            "meaning_ja": "結局"
+        },
+        {
+            "id": 15,
+            "term": "at all",
+            "meaning_ja": "少しも"
+        },
+        {
+            "id": 16,
+            "term": "in all",
+            "meaning_ja": "全部で"
+        },
+        {
+            "id": 17,
+            "term": "all at once",
+            "meaning_ja": "突然"
+        },
+        {
+            "id": 18,
+            "term": "once and for all",
+            "meaning_ja": "きっぱりと"
+        },
+        {
+            "id": 19,
+            "term": "all of a sudden",
+            "meaning_ja": "突然"
+        },
+        {
+            "id": 20,
+            "term": "at once",
+            "meaning_ja": "すぐに、同時に"
+        },
+        {
+            "id": 21,
+            "term": "at first",
+            "meaning_ja": "最初は"
+        },
+        {
+            "id": 22,
+            "term": "at last",
+            "meaning_ja": "ついに"
+        },
+        {
+            "id": 23,
+            "term": "at least",
+            "meaning_ja": "少なくとも"
+        },
+        {
+            "id": 24,
+            "term": "at most",
+            "meaning_ja": "多くても"
+        },
+        {
+            "id": 25,
+            "term": "at best",
+            "meaning_ja": "よくても"
+        },
+        {
+            "id": 26,
+            "term": "not in the least",
+            "meaning_ja": "少しも～ない"
+        },
+        {
+            "id": 27,
+            "term": "at any rate",
+            "meaning_ja": "とにかく"
+        },
+        {
+            "id": 28,
+            "term": "at times",
+            "meaning_ja": "時々"
+        },
+        {
+            "id": 29,
+            "term": "at the latest",
+            "meaning_ja": "遅くとも"
+        },
+        {
+            "id": 30,
+            "term": "at the moment",
+            "meaning_ja": "現在のところ"
+        },
+        {
+            "id": 31,
+            "term": "for the moment",
+            "meaning_ja": "さしあたり"
+        },
+        {
+            "id": 32,
+            "term": "for the time being",
+            "meaning_ja": "当分の間"
+        },
+        {
+            "id": 33,
+            "term": "at a loss",
+            "meaning_ja": "途方に暮れて"
+        },
+        {
+            "id": 34,
+            "term": "in a sense",
+            "meaning_ja": "ある意味では"
+        },
+        {
+            "id": 35,
+            "term": "in a way",
+            "meaning_ja": "ある点では"
+        },
+        {
+            "id": 36,
+            "term": "in the long run",
+            "meaning_ja": "長い目で見れば"
+        },
+        {
+            "id": 37,
+            "term": "in the way",
+            "meaning_ja": "邪魔になって"
+        },
+        {
+            "id": 38,
+            "term": "on the way",
+            "meaning_ja": "途中で"
+        },
+        {
+            "id": 39,
+            "term": "by the way",
+            "meaning_ja": "ところで"
+        },
+        {
+            "id": 40,
+            "term": "by way of",
+            "meaning_ja": "～経由で"
+        },
+        {
+            "id": 41,
+            "term": "in no time",
+            "meaning_ja": "すぐに"
+        },
+        {
+            "id": 42,
+            "term": "in time",
+            "meaning_ja": "間に合って"
+        },
+        {
+            "id": 43,
+            "term": "on time",
+            "meaning_ja": "時間通りに"
+        },
+        {
+            "id": 44,
+            "term": "behind time",
+            "meaning_ja": "遅れて"
+        },
+        {
+            "id": 45,
+            "term": "ahead of time",
+            "meaning_ja": "予定より早く"
+        },
+        {
+            "id": 46,
+            "term": "from time to time",
+            "meaning_ja": "時々"
+        },
+        {
+            "id": 47,
+            "term": "in the first place",
+            "meaning_ja": "まず第一に"
+        },
+        {
+            "id": 48,
+            "term": "in other words",
+            "meaning_ja": "言い換えれば"
+        },
+        {
+            "id": 49,
+            "term": "in short",
+            "meaning_ja": "要するに"
+        },
+        {
+            "id": 50,
+            "term": "in brief",
+            "meaning_ja": "手短に言えば"
+        },
+        {
+            "id": 51,
+            "term": "in detail",
+            "meaning_ja": "詳しく"
+        },
+        {
+            "id": 52,
+            "term": "in fact",
+            "meaning_ja": "実際には"
+        },
+        {
+            "id": 53,
+            "term": "as a matter of fact",
+            "meaning_ja": "実際には"
+        },
+        {
+            "id": 54,
+            "term": "in case of",
+            "meaning_ja": "～の場合には"
+        },
+        {
+            "id": 55,
+            "term": "in spite of",
+            "meaning_ja": "～にもかかわらず"
+        },
+        {
+            "id": 56,
+            "term": "instead of",
+            "meaning_ja": "～の代わりに"
+        },
+        {
+            "id": 57,
+            "term": "in terms of",
+            "meaning_ja": "～の点から"
+        },
+        {
+            "id": 58,
+            "term": "in favor of",
+            "meaning_ja": "～に賛成して"
+        },
+        {
+            "id": 59,
+            "term": "in charge of",
+            "meaning_ja": "～を担当して"
+        },
+        {
+            "id": 60,
+            "term": "in search of",
+            "meaning_ja": "～を探して"
+        },
+        {
+            "id": 61,
+            "term": "in honor of",
+            "meaning_ja": "～に敬意を表して"
+        },
+        {
+            "id": 62,
+            "term": "in need of",
+            "meaning_ja": "～を必要として"
+        },
+        {
+            "id": 63,
+            "term": "in the face of",
+            "meaning_ja": "～にもかかわらず"
+        },
+        {
+            "id": 64,
+            "term": "in the middle of",
+            "meaning_ja": "～の真ん中に"
+        },
+        {
+            "id": 65,
+            "term": "on account of",
+            "meaning_ja": "～のために"
+        },
+        {
+            "id": 66,
+            "term": "on behalf of",
+            "meaning_ja": "～を代表して"
+        },
+        {
+            "id": 67,
+            "term": "on the basis of",
+            "meaning_ja": "～に基づいて"
+        },
+        {
+            "id": 68,
+            "term": "on the verge of",
+            "meaning_ja": "まさに～しようとして"
+        },
+        {
+            "id": 69,
+            "term": "by means of",
+            "meaning_ja": "～によって"
+        },
+        {
+            "id": 70,
+            "term": "by virtue of",
+            "meaning_ja": "～のおかげで"
+        },
+        {
+            "id": 71,
+            "term": "for the sake of",
+            "meaning_ja": "～のために"
+        },
+        {
+            "id": 72,
+            "term": "with regard to",
+            "meaning_ja": "～に関して"
+        },
+        {
+            "id": 73,
+            "term": "as for",
+            "meaning_ja": "～に関しては"
+        },
+        {
+            "id": 74,
+            "term": "as to",
+            "meaning_ja": "～について"
+        },
+        {
+            "id": 75,
+            "term": "apart from",
+            "meaning_ja": "～は別として"
+        },
+        {
+            "id": 76,
+            "term": "aside from",
+            "meaning_ja": "～は別として"
+        },
+        {
+            "id": 77,
+            "term": "according to",
+            "meaning_ja": "～によると"
+        },
+        {
+            "id": 78,
+            "term": "thanks to",
+            "meaning_ja": "～のおかげで"
+        },
+        {
+            "id": 79,
+            "term": "due to",
+            "meaning_ja": "～のために"
+        },
+        {
+            "id": 80,
+            "term": "owing to",
+            "meaning_ja": "～のために"
+        },
+        {
+            "id": 81,
+            "term": "contrary to",
+            "meaning_ja": "～に反して"
+        },
+        {
+            "id": 82,
+            "term": "as opposed to",
+            "meaning_ja": "～とは対照的に"
+        },
+        {
+            "id": 83,
+            "term": "prior to",
+            "meaning_ja": "～に先立って"
+        },
+        {
+            "id": 84,
+            "term": "with a view to",
+            "meaning_ja": "～する目的で"
+        },
+        {
+            "id": 85,
+            "term": "when it comes to",
+            "meaning_ja": "～ということになると"
+        },
+        {
+            "id": 86,
+            "term": "so far",
+            "meaning_ja": "今のところ"
+        },
+        {
+            "id": 87,
+            "term": "so far as",
+            "meaning_ja": "～の限りでは"
+        },
+        {
+            "id": 88,
+            "term": "so long as",
+            "meaning_ja": "～する限り"
+        },
+        {
+            "id": 89,
+            "term": "as long as",
+            "meaning_ja": "～する限り"
+        },
+        {
+            "id": 90,
+            "term": "as well as",
+            "meaning_ja": "～と同様に"
+        },
+        {
+            "id": 91,
+            "term": "as good as",
+            "meaning_ja": "～も同然で"
+        },
+        {
+            "id": 92,
+            "term": "as far as",
+            "meaning_ja": "～の限りでは"
+        },
+        {
+            "id": 93,
+            "term": "as soon as",
+            "meaning_ja": "～するとすぐに"
+        },
+        {
+            "id": 94,
+            "term": "no sooner ~ than",
+            "meaning_ja": "～するとすぐに"
+        },
+        {
+            "id": 95,
+            "term": "hardly ~ when",
+            "meaning_ja": "～するとすぐに"
+        },
+        {
+            "id": 96,
+            "term": "no longer",
+            "meaning_ja": "もはや～ない"
+        },
+        {
+            "id": 97,
+            "term": "no more",
+            "meaning_ja": "もはや～ない"
+        },
+        {
+            "id": 98,
+            "term": "no less than",
+            "meaning_ja": "～も（強調）"
+        },
+        {
+            "id": 99,
+            "term": "no more than",
+            "meaning_ja": "わずか～しか"
+        },
+        {
+            "id": 100,
+            "term": "not more than",
+            "meaning_ja": "多くても"
+        },
+        {
+            "id": 101,
+            "term": "not less than",
+            "meaning_ja": "少なくとも"
+        },
+        {
+            "id": 102,
+            "term": "much less",
+            "meaning_ja": "まして～ない"
+        },
+        {
+            "id": 103,
+            "term": "still less",
+            "meaning_ja": "まして～ない"
+        },
+        {
+            "id": 104,
+            "term": "much more",
+            "meaning_ja": "まして～だ"
+        },
+        {
+            "id": 105,
+            "term": "still more",
+            "meaning_ja": "まして～だ"
+        },
+        {
+            "id": 106,
+            "term": "more or less",
+            "meaning_ja": "多かれ少なかれ"
+        },
+        {
+            "id": 107,
+            "term": "sooner or later",
+            "meaning_ja": "遅かれ早かれ"
+        },
+        {
+            "id": 108,
+            "term": "little by little",
+            "meaning_ja": "少しずつ"
+        },
+        {
+            "id": 109,
+            "term": "one after another",
+            "meaning_ja": "次々と"
+        },
+        {
+            "id": 110,
+            "term": "side by side",
+            "meaning_ja": "並んで"
+        },
+        {
+            "id": 111,
+            "term": "hand in hand",
+            "meaning_ja": "手を取り合って"
+        },
+        {
+            "id": 112,
+            "term": "face to face",
+            "meaning_ja": "面と向かって"
+        },
+        {
+            "id": 113,
+            "term": "from now on",
+            "meaning_ja": "今後は"
+        },
+        {
+            "id": 114,
+            "term": "from then on",
+            "meaning_ja": "それ以来"
+        },
+        {
+            "id": 115,
+            "term": "now and then",
+            "meaning_ja": "時々"
+        },
+        {
+            "id": 116,
+            "term": "here and there",
+            "meaning_ja": "あちこちに"
+        },
+        {
+            "id": 117,
+            "term": "once in a while",
+            "meaning_ja": "時々"
+        },
+        {
+            "id": 118,
+            "term": "every now and then",
+            "meaning_ja": "時々"
+        },
+        {
+            "id": 119,
+            "term": "every other day",
+            "meaning_ja": "1日おきに"
+        },
+        {
+            "id": 120,
+            "term": "day after day",
+            "meaning_ja": "来る日も来る日も"
+        },
+        {
+            "id": 121,
+            "term": "day by day",
+            "meaning_ja": "日々"
+        },
+        {
+            "id": 122,
+            "term": "year after year",
+            "meaning_ja": "毎年毎年"
+        },
+        {
+            "id": 123,
+            "term": "over and over",
+            "meaning_ja": "何度も繰り返し"
+        },
+        {
+            "id": 124,
+            "term": "again and again",
+            "meaning_ja": "何度も"
+        },
+        {
+            "id": 125,
+            "term": "time after time",
+            "meaning_ja": "繰り返し"
+        },
+        {
+            "id": 126,
+            "term": "on and on",
+            "meaning_ja": "どんどん"
+        },
+        {
+            "id": 127,
+            "term": "up to now",
+            "meaning_ja": "今まで"
+        },
+        {
+            "id": 128,
+            "term": "up to date",
+            "meaning_ja": "最新の"
+        },
+        {
+            "id": 129,
+            "term": "out of date",
+            "meaning_ja": "時代遅れの"
+        },
+        {
+            "id": 130,
+            "term": "out of the question",
+            "meaning_ja": "問題外の"
+        },
+        {
+            "id": 131,
+            "term": "out of place",
+            "meaning_ja": "場違いの"
+        },
+        {
+            "id": 132,
+            "term": "out of sight",
+            "meaning_ja": "見えない所に"
+        },
+        {
+            "id": 133,
+            "term": "out of reach",
+            "meaning_ja": "手の届かない所に"
+        },
+        {
+            "id": 134,
+            "term": "by no means",
+            "meaning_ja": "決して～ない"
+        },
+        {
+            "id": 135,
+            "term": "by all means",
+            "meaning_ja": "ぜひとも"
+        },
+        {
+            "id": 136,
+            "term": "by far",
+            "meaning_ja": "はるかに"
+        },
+        {
+            "id": 137,
+            "term": "so to speak",
+            "meaning_ja": "いわば"
+        },
+        {
+            "id": 138,
+            "term": "to be sure",
+            "meaning_ja": "確かに"
+        },
+        {
+            "id": 139,
+            "term": "to begin with",
+            "meaning_ja": "まず第一に"
+        },
+        {
+            "id": 140,
+            "term": "to make matters worse",
+            "meaning_ja": "さらに悪いことに"
+        },
+        {
+            "id": 141,
+            "term": "to say nothing of",
+            "meaning_ja": "～は言うまでもなく"
+        },
+        {
+            "id": 142,
+            "term": "not to mention",
+            "meaning_ja": "～は言うまでもなく"
+        },
+        {
+            "id": 143,
+            "term": "needless to say",
+            "meaning_ja": "言うまでもなく"
+        },
+        {
+            "id": 144,
+            "term": "to tell the truth",
+            "meaning_ja": "本当のことを言えば"
+        },
+        {
+            "id": 145,
+            "term": "to be frank with you",
+            "meaning_ja": "率直に言えば"
+        },
+        {
+            "id": 146,
+            "term": "to be honest",
+            "meaning_ja": "正直に言えば"
+        },
+        {
+            "id": 147,
+            "term": "to say the least",
+            "meaning_ja": "控えめに言っても"
+        },
+        {
+            "id": 148,
+            "term": "so as to",
+            "meaning_ja": "～するために"
+        },
+        {
+            "id": 149,
+            "term": "in order to",
+            "meaning_ja": "～するために"
+        },
+        {
+            "id": 150,
+            "term": "so that ~ can",
+            "meaning_ja": "～できるように"
+        },
+        {
+            "id": 151,
+            "term": "in order that",
+            "meaning_ja": "～するために"
+        },
+        {
+            "id": 152,
+            "term": "have yet to",
+            "meaning_ja": "まだ～していない"
+        },
+        {
+            "id": 153,
+            "term": "be about to",
+            "meaning_ja": "まさに～しようとしている"
+        },
+        {
+            "id": 154,
+            "term": "be likely to",
+            "meaning_ja": "～しそうだ"
+        },
+        {
+            "id": 155,
+            "term": "be willing to",
+            "meaning_ja": "進んで～する"
+        },
+        {
+            "id": 156,
+            "term": "be reluctant to",
+            "meaning_ja": "～したがらない"
+        },
+        {
+            "id": 157,
+            "term": "be apt to",
+            "meaning_ja": "～しがちだ"
+        },
+        {
+            "id": 158,
+            "term": "be prone to",
+            "meaning_ja": "～しがちだ"
+        },
+        {
+            "id": 159,
+            "term": "be liable to",
+            "meaning_ja": "～しがちだ"
+        },
+        {
+            "id": 160,
+            "term": "be inclined to",
+            "meaning_ja": "～する傾向がある"
+        },
+        {
+            "id": 161,
+            "term": "be supposed to",
+            "meaning_ja": "～することになっている"
+        },
+        {
+            "id": 162,
+            "term": "be bound to",
+            "meaning_ja": "きっと～する"
+        },
+        {
+            "id": 163,
+            "term": "be sure to",
+            "meaning_ja": "必ず～する"
+        },
+        {
+            "id": 164,
+            "term": "be certain to",
+            "meaning_ja": "必ず～する"
+        },
+        {
+            "id": 165,
+            "term": "be used to",
+            "meaning_ja": "～に慣れている"
+        },
+        {
+            "id": 166,
+            "term": "be accustomed to",
+            "meaning_ja": "～に慣れている"
+        },
+        {
+            "id": 167,
+            "term": "used to",
+            "meaning_ja": "以前は～だった"
+        },
+        {
+            "id": 168,
+            "term": "be due to",
+            "meaning_ja": "～する予定だ"
+        },
+        {
+            "id": 169,
+            "term": "what is called",
+            "meaning_ja": "いわゆる"
+        },
+        {
+            "id": 170,
+            "term": "what we call",
+            "meaning_ja": "いわゆる"
+        }
+    ]
+}

@@ -1,0 +1,504 @@
+{
+    "words": [
+        {
+            "id": 1,
+            "term": "appointment",
+            "meaning_ja": "約束、予約"
+        },
+        {
+            "id": 2,
+            "term": "confirm",
+            "meaning_ja": "確認する"
+        },
+        {
+            "id": 3,
+            "term": "schedule",
+            "meaning_ja": "予定、スケジュール"
+        },
+        {
+            "id": 4,
+            "term": "available",
+            "meaning_ja": "利用可能な、空いている"
+        },
+        {
+            "id": 5,
+            "term": "representative",
+            "meaning_ja": "代表者、担当者"
+        },
+        {
+            "id": 6,
+            "term": "inquiry",
+            "meaning_ja": "問い合わせ"
+        },
+        {
+            "id": 7,
+            "term": "reimburse",
+            "meaning_ja": "払い戻す、弁償する"
+        },
+        {
+            "id": 8,
+            "term": "affordable",
+            "meaning_ja": "手頃な価格の"
+        },
+        {
+            "id": 9,
+            "term": "eligible",
+            "meaning_ja": "資格のある"
+        },
+        {
+            "id": 10,
+            "term": "mandatory",
+            "meaning_ja": "義務的な、必須の"
+        },
+        {
+            "id": 11,
+            "term": "hesitate",
+            "meaning_ja": "ためらう"
+        },
+        {
+            "id": 12,
+            "term": "complimentary",
+            "meaning_ja": "無料の、称賛の"
+        },
+        {
+            "id": 13,
+            "term": "colleague",
+            "meaning_ja": "同僚"
+        },
+        {
+            "id": 14,
+            "term": "promptly",
+            "meaning_ja": "迅速に"
+        },
+        {
+            "id": 15,
+            "term": "regarding",
+            "meaning_ja": "〜に関して"
+        },
+        {
+            "id": 16,
+            "term": "submit",
+            "meaning_ja": "提出する"
+        },
+        {
+            "id": 17,
+            "term": "expire",
+            "meaning_ja": "期限が切れる"
+        },
+        {
+            "id": 18,
+            "term": "extensive",
+            "meaning_ja": "広範囲の"
+        },
+        {
+            "id": 19,
+            "term": "proceed",
+            "meaning_ja": "進む、続ける"
+        },
+        {
+            "id": 20,
+            "term": "accommodate",
+            "meaning_ja": "収容する、対応する"
+        },
+        {
+            "id": 21,
+            "term": "agenda",
+            "meaning_ja": "議題、予定表"
+        },
+        {
+            "id": 22,
+            "term": "anticipate",
+            "meaning_ja": "予期する"
+        },
+        {
+            "id": 23,
+            "term": "appliance",
+            "meaning_ja": "電化製品"
+        },
+        {
+            "id": 24,
+            "term": "approximately",
+            "meaning_ja": "おおよそ"
+        },
+        {
+            "id": 25,
+            "term": "assistance",
+            "meaning_ja": "援助、支援"
+        },
+        {
+            "id": 26,
+            "term": "authorize",
+            "meaning_ja": "認可する"
+        },
+        {
+            "id": 27,
+            "term": "beverage",
+            "meaning_ja": "飲み物"
+        },
+        {
+            "id": 28,
+            "term": "brochure",
+            "meaning_ja": "パンフレット"
+        },
+        {
+            "id": 29,
+            "term": "characteristic",
+            "meaning_ja": "特徴"
+        },
+        {
+            "id": 30,
+            "term": "committed",
+            "meaning_ja": "献身的な"
+        },
+        {
+            "id": 31,
+            "term": "compensation",
+            "meaning_ja": "報酬、補償"
+        },
+        {
+            "id": 32,
+            "term": "comprehensive",
+            "meaning_ja": "包括的な"
+        },
+        {
+            "id": 33,
+            "term": "concerning",
+            "meaning_ja": "〜に関して"
+        },
+        {
+            "id": 34,
+            "term": "consecutive",
+            "meaning_ja": "連続した"
+        },
+        {
+            "id": 35,
+            "term": "considerable",
+            "meaning_ja": "かなりの"
+        },
+        {
+            "id": 36,
+            "term": "consistently",
+            "meaning_ja": "一貫して"
+        },
+        {
+            "id": 37,
+            "term": "convenient",
+            "meaning_ja": "便利な"
+        },
+        {
+            "id": 38,
+            "term": "currently",
+            "meaning_ja": "現在"
+        },
+        {
+            "id": 39,
+            "term": "demonstrate",
+            "meaning_ja": "実演する、証明する"
+        },
+        {
+            "id": 40,
+            "term": "directory",
+            "meaning_ja": "名簿、住所録"
+        },
+        {
+            "id": 41,
+            "term": "disruption",
+            "meaning_ja": "混乱、中断"
+        },
+        {
+            "id": 42,
+            "term": "duplicate",
+            "meaning_ja": "複製する"
+        },
+        {
+            "id": 43,
+            "term": "efficiently",
+            "meaning_ja": "効率的に"
+        },
+        {
+            "id": 44,
+            "term": "enthusiastic",
+            "meaning_ja": "熱心な"
+        },
+        {
+            "id": 45,
+            "term": "essential",
+            "meaning_ja": "不可欠な"
+        },
+        {
+            "id": 46,
+            "term": "established",
+            "meaning_ja": "確立された"
+        },
+        {
+            "id": 47,
+            "term": "exceptional",
+            "meaning_ja": "並外れた"
+        },
+        {
+            "id": 48,
+            "term": "expertise",
+            "meaning_ja": "専門知識"
+        },
+        {
+            "id": 49,
+            "term": "facilitate",
+            "meaning_ja": "促進する"
+        },
+        {
+            "id": 50,
+            "term": "formerly",
+            "meaning_ja": "以前は"
+        },
+        {
+            "id": 51,
+            "term": "frequently",
+            "meaning_ja": "頻繁に"
+        },
+        {
+            "id": 52,
+            "term": "gradually",
+            "meaning_ja": "徐々に"
+        },
+        {
+            "id": 53,
+            "term": "headquarters",
+            "meaning_ja": "本社"
+        },
+        {
+            "id": 54,
+            "term": "ideal",
+            "meaning_ja": "理想的な"
+        },
+        {
+            "id": 55,
+            "term": "immediately",
+            "meaning_ja": "すぐに"
+        },
+        {
+            "id": 56,
+            "term": "implement",
+            "meaning_ja": "実施する"
+        },
+        {
+            "id": 57,
+            "term": "improvement",
+            "meaning_ja": "改善"
+        },
+        {
+            "id": 58,
+            "term": "incentive",
+            "meaning_ja": "動機、報奨金"
+        },
+        {
+            "id": 59,
+            "term": "incur",
+            "meaning_ja": "（費用を）負う"
+        },
+        {
+            "id": 60,
+            "term": "indicate",
+            "meaning_ja": "示す"
+        },
+        {
+            "id": 61,
+            "term": "initiative",
+            "meaning_ja": "取り組み、率先"
+        },
+        {
+            "id": 62,
+            "term": "inspector",
+            "meaning_ja": "検査官"
+        },
+        {
+            "id": 63,
+            "term": "integrate",
+            "meaning_ja": "統合する"
+        },
+        {
+            "id": 64,
+            "term": "inventory",
+            "meaning_ja": "在庫"
+        },
+        {
+            "id": 65,
+            "term": "invoice",
+            "meaning_ja": "請求書"
+        },
+        {
+            "id": 66,
+            "term": "itinerary",
+            "meaning_ja": "旅程"
+        },
+        {
+            "id": 67,
+            "term": "landlord",
+            "meaning_ja": "家主"
+        },
+        {
+            "id": 68,
+            "term": "launch",
+            "meaning_ja": "発売する、開始する"
+        },
+        {
+            "id": 69,
+            "term": "legislation",
+            "meaning_ja": "法律、立法"
+        },
+        {
+            "id": 70,
+            "term": "likewise",
+            "meaning_ja": "同様に"
+        },
+        {
+            "id": 71,
+            "term": "maintenance",
+            "meaning_ja": "メンテナンス"
+        },
+        {
+            "id": 72,
+            "term": "merchandise",
+            "meaning_ja": "商品"
+        },
+        {
+            "id": 73,
+            "term": "minimize",
+            "meaning_ja": "最小限にする"
+        },
+        {
+            "id": 74,
+            "term": "negotiate",
+            "meaning_ja": "交渉する"
+        },
+        {
+            "id": 75,
+            "term": "newsletter",
+            "meaning_ja": "ニュースレター"
+        },
+        {
+            "id": 76,
+            "term": "objective",
+            "meaning_ja": "目標、客観的な"
+        },
+        {
+            "id": 77,
+            "term": "obligation",
+            "meaning_ja": "義務"
+        },
+        {
+            "id": 78,
+            "term": "obtain",
+            "meaning_ja": "得る"
+        },
+        {
+            "id": 79,
+            "term": "occasionally",
+            "meaning_ja": "時々"
+        },
+        {
+            "id": 80,
+            "term": "occupancy",
+            "meaning_ja": "占有、入居"
+        },
+        {
+            "id": 81,
+            "term": "ongoing",
+            "meaning_ja": "進行中の"
+        },
+        {
+            "id": 82,
+            "term": "opportunity",
+            "meaning_ja": "機会"
+        },
+        {
+            "id": 83,
+            "term": "outstanding",
+            "meaning_ja": "傑出した、未払いの"
+        },
+        {
+            "id": 84,
+            "term": "overview",
+            "meaning_ja": "概要"
+        },
+        {
+            "id": 85,
+            "term": "participate",
+            "meaning_ja": "参加する"
+        },
+        {
+            "id": 86,
+            "term": "patron",
+            "meaning_ja": "常連客、後援者"
+        },
+        {
+            "id": 87,
+            "term": "pedestrian",
+            "meaning_ja": "歩行者"
+        },
+        {
+            "id": 88,
+            "term": "permit",
+            "meaning_ja": "許可する、許可証"
+        },
+        {
+            "id": 89,
+            "term": "personnel",
+            "meaning_ja": "人事、職員"
+        },
+        {
+            "id": 90,
+            "term": "pharmaceutical",
+            "meaning_ja": "製薬の"
+        },
+        {
+            "id": 91,
+            "term": "postpone",
+            "meaning_ja": "延期する"
+        },
+        {
+            "id": 92,
+            "term": "premises",
+            "meaning_ja": "敷地、建物"
+        },
+        {
+            "id": 93,
+            "term": "previous",
+            "meaning_ja": "以前の"
+        },
+        {
+            "id": 94,
+            "term": "primarily",
+            "meaning_ja": "主に"
+        },
+        {
+            "id": 95,
+            "term": "priority",
+            "meaning_ja": "優先事項"
+        },
+        {
+            "id": 96,
+            "term": "productive",
+            "meaning_ja": "生産的な"
+        },
+        {
+            "id": 97,
+            "term": "proficiency",
+            "meaning_ja": "熟練"
+        },
+        {
+            "id": 98,
+            "term": "prohibit",
+            "meaning_ja": "禁止する"
+        },
+        {
+            "id": 99,
+            "term": "prominent",
+            "meaning_ja": "著名な"
+        },
+        {
+            "id": 100,
+            "term": "prospective",
+            "meaning_ja": "見込みのある"
+        }
+    ]
+}

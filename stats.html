@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#10b981">
+    <title>単語テスト - 統計</title>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+
+    <!-- Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+</head>
+
+<body class="bg-gradient-to-br from-emerald-50 to-lime-50 min-h-screen pb-20">
+    <!-- ヘッダー -->
+    <header class="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white p-6 shadow-lg">
+        <div class="max-w-md mx-auto">
+            <h1 class="text-3xl font-bold">📊 マイページ</h1>
+            <p class="text-emerald-100 text-sm mt-1">学習の成果を確認しよう</p>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main class="max-w-md mx-auto p-4 mt-4">
+        <!-- 全体統計サマリー -->
+        <div class="bg-white rounded-3xl shadow-lg p-6 mb-6">
+            <h2 class="text-xl font-bold text-gray-800 mb-4">📈 全体統計</h2>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-gradient-to-br from-emerald-100 to-emerald-50 rounded-2xl p-4 text-center">
+                    <div class="text-3xl font-bold text-emerald-600" id="totalTests">0</div>
+                    <div class="text-sm text-gray-600">総テスト数</div>
+                </div>
+                <div class="bg-gradient-to-br from-blue-100 to-blue-50 rounded-2xl p-4 text-center">
+                    <div class="text-3xl font-bold text-blue-600" id="totalQuestions">0</div>
+                    <div class="text-sm text-gray-600">総問題数</div>
+                </div>
+                <div class="bg-gradient-to-br from-purple-100 to-purple-50 rounded-2xl p-4 text-center">
+                    <div class="text-3xl font-bold text-purple-600" id="totalTime">0分</div>
+                    <div class="text-sm text-gray-600">総学習時間</div>
+                </div>
+                <div class="bg-gradient-to-br from-pink-100 to-pink-50 rounded-2xl p-4 text-center">
+                    <div class="text-3xl font-bold text-pink-600" id="averageScore">0%</div>
+                    <div class="text-sm text-gray-600">平均正答率</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 正答率グラフ -->
+        <div class="bg-white rounded-3xl shadow-lg p-6 mb-6">
+            <h2 class="text-xl font-bold text-gray-800 mb-4">🎯 全体正答率</h2>
+            <div class="flex justify-center">
+                <canvas id="accuracyChart" width="250" height="250"></canvas>
+            </div>
+        </div>
+
+        <!-- 直近7日間の学習時間 -->
+        <div class="bg-white rounded-3xl shadow-lg p-6 mb-6">
+            <h2 class="text-xl font-bold text-gray-800 mb-4">📅 直近7日間の学習</h2>
+            <canvas id="weeklyChart" width="400" height="250"></canvas>
+        </div>
+
+        <!-- 学習履歴 -->
+        <div class="bg-white rounded-3xl shadow-lg p-6 mb-6">
+            <div class="flex justify-between items-center mb-4">
+                <h2 class="text-xl font-bold text-gray-800">📝 学習履歴</h2>
+                <button onclick="clearHistory()" class="text-sm text-red-500 hover:text-red-700">
+                    全削除
+                </button>
+            </div>
+            <div id="historyList" class="space-y-3 max-h-96 overflow-y-auto">
+                <!-- JavaScriptで動的に生成 -->
+            </div>
+        </div>
+    </main>
+
+    <!-- 下部ナビゲーション -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white border-t-4 border-emerald-500 shadow-2xl">
+        <div class="max-w-md mx-auto flex justify-around items-center py-3">
+            <a href="/index.html" class="nav-item flex flex-col items-center">
+                <div class="text-2xl mb-1">🏠</div>
+                <span class="text-xs font-bold">ホーム</span>
+            </a>
+            <a href="/test.html" class="nav-item flex flex-col items-center">
+                <div class="text-2xl mb-1">✏️</div>
+                <span class="text-xs font-bold">テスト</span>
+            </a>
+            <a href="/stats.html" class="nav-item active flex flex-col items-center">
+                <div class="text-2xl mb-1">📊</div>
+                <span class="text-xs font-bold">統計</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Scripts -->
+    <script src="/js/vocab-data.js"></script>
+    <script src="/js/storage.js"></script>
+    <script src="/js/stats.js"></script>
+</body>
+
+</html>
