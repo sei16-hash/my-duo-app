@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="theme-color" content="#10b981">
-    <title>単語テスト - テスト中</title>
+    <title>単語テスチE- チE��ト中</title>
 
     <!-- PWA Manifest -->
     <link rel="manifest" href="/manifest.json">
@@ -22,51 +22,51 @@
     <header class="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white p-6 shadow-lg">
         <div class="max-w-md mx-auto">
             <div class="flex items-center justify-between">
-                <button onclick="goBack()" class="text-2xl hover:scale-110 transform transition">←</button>
-                <h1 class="text-xl font-bold" id="bookTitle">単語テスト</h1>
+                <button onclick="goBack()" class="text-2xl hover:scale-110 transform transition">ↁE/button>
+                <h1 class="text-xl font-bold" id="bookTitle">単語テスチE/h1>
                 <div class="w-8"></div>
             </div>
         </div>
     </header>
 
-    <!-- テスト設定画面 -->
+    <!-- チE��ト設定画面 -->
     <div id="setupScreen" class="max-w-md mx-auto p-6">
         <div class="bg-white rounded-3xl shadow-lg p-8 mb-6">
-            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">テスト設定</h2>
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">チE��ト設宁E/h2>
 
-            <!-- 問題数選択 -->
+            <!-- 問題数選抁E-->
             <div class="mb-6">
-                <label class="block text-gray-700 font-bold mb-3">問題数を選択</label>
+                <label class="block text-gray-700 font-bold mb-3">問題数を選抁E/label>
                 <div class="grid grid-cols-3 gap-3">
                     <button onclick="setQuestionCount(10)"
                         class="question-count-btn bg-emerald-100 text-emerald-700 py-4 rounded-2xl font-bold text-lg hover:bg-emerald-200 transition active">
-                        10問
+                        10啁E
                     </button>
                     <button onclick="setQuestionCount(20)"
                         class="question-count-btn bg-emerald-100 text-emerald-700 py-4 rounded-2xl font-bold text-lg hover:bg-emerald-200 transition">
-                        20問
+                        20啁E
                     </button>
                     <button onclick="setQuestionCount(30)"
                         class="question-count-btn bg-emerald-100 text-emerald-700 py-4 rounded-2xl font-bold text-lg hover:bg-emerald-200 transition">
-                        30問
+                        30啁E
                     </button>
                 </div>
             </div>
 
-            <!-- テスト開始ボタン -->
+            <!-- チE��ト開始�Eタン -->
             <button onclick="startTest()"
                 class="w-full bg-gradient-to-r from-emerald-500 to-emerald-600 text-white py-5 rounded-3xl font-bold text-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition">
-                テスト開始 🚀
+                チE��ト開姁E🚀
             </button>
         </div>
     </div>
 
-    <!-- テスト画面 -->
+    <!-- チE��ト画面 -->
     <div id="testScreen" class="hidden max-w-md mx-auto p-6">
         <!-- 進捗バー -->
         <div class="bg-white rounded-2xl shadow-lg p-4 mb-6">
             <div class="flex justify-between text-sm text-gray-600 mb-2">
-                <span id="progressText">問題 1 / 10</span>
+                <span id="progressText">問顁E1 / 10</span>
                 <span id="scoreText">正解: 0</span>
             </div>
             <div class="bg-gray-200 h-3 rounded-full overflow-hidden">
@@ -76,17 +76,17 @@
             </div>
         </div>
 
-        <!-- 問題カード -->
+        <!-- 問題カーチE-->
         <div class="bg-white rounded-3xl shadow-2xl p-8 mb-6 min-h-[200px] flex flex-col justify-center">
             <div class="text-center">
-                <p class="text-gray-500 text-sm mb-2">この単語の意味は？</p>
+                <p class="text-gray-500 text-sm mb-2">こ�E単語�E意味は�E�E/p>
                 <h2 id="questionWord" class="text-4xl font-bold text-gray-800 mb-4">loading...</h2>
             </div>
         </div>
 
         <!-- 選択肢 -->
         <div id="choicesContainer" class="space-y-3">
-            <!-- JavaScriptで動的に生成 -->
+            <!-- JavaScriptで動的に生�E -->
         </div>
     </div>
 
@@ -94,7 +94,7 @@
     <div id="resultScreen" class="hidden max-w-md mx-auto p-6">
         <div class="bg-white rounded-3xl shadow-lg p-8 text-center">
             <div class="text-6xl mb-4" id="resultEmoji">🎉</div>
-            <h2 class="text-3xl font-bold text-gray-800 mb-2">お疲れ様！</h2>
+            <h2 class="text-3xl font-bold text-gray-800 mb-2">お疲れ様！E/h2>
 
             <!-- スコア表示 -->
             <div class="my-6">
@@ -102,7 +102,7 @@
                 <p class="text-gray-600" id="finalDetail">10問中 0問正解</p>
             </div>
 
-            <!-- 詳細統計 -->
+            <!-- 詳細統訁E-->
             <div class="grid grid-cols-2 gap-4 mb-6">
                 <div class="bg-emerald-50 rounded-2xl p-4">
                     <div class="text-2xl font-bold text-emerald-600" id="correctCount">0</div>
@@ -114,11 +114,11 @@
                 </div>
             </div>
 
-            <!-- 間違えた単語 -->
+            <!-- 間違えた単誁E-->
             <div id="wrongWordsSection" class="hidden mb-6">
-                <h3 class="text-left font-bold text-gray-700 mb-3">間違えた単語</h3>
+                <h3 class="text-left font-bold text-gray-700 mb-3">間違えた単誁E/h3>
                 <div id="wrongWordsList" class="text-left space-y-2 max-h-60 overflow-y-auto">
-                    <!-- JavaScriptで動的に生成 -->
+                    <!-- JavaScriptで動的に生�E -->
                 </div>
             </div>
 
@@ -130,7 +130,7 @@
                 </button>
                 <button onclick="goHome()"
                     class="w-full bg-gray-100 text-gray-700 py-4 rounded-3xl font-bold hover:bg-gray-200 transition">
-                    ホームに戻る 🏠
+                    ホ�Eムに戻めE🏠
                 </button>
             </div>
         </div>
@@ -141,15 +141,15 @@
         <div class="max-w-md mx-auto flex justify-around items-center py-3">
             <a href="/index.html" class="nav-item flex flex-col items-center">
                 <div class="text-2xl mb-1">🏠</div>
-                <span class="text-xs font-bold">ホーム</span>
+                <span class="text-xs font-bold">ホ�Eム</span>
             </a>
             <a href="/test.html" class="nav-item active flex flex-col items-center">
-                <div class="text-2xl mb-1">✏️</div>
-                <span class="text-xs font-bold">テスト</span>
+                <div class="text-2xl mb-1">✏︁E/div>
+                <span class="text-xs font-bold">チE��チE/span>
             </a>
             <a href="/stats.html" class="nav-item flex flex-col items-center">
                 <div class="text-2xl mb-1">📊</div>
-                <span class="text-xs font-bold">統計</span>
+                <span class="text-xs font-bold">統訁E/span>
             </a>
         </div>
     </nav>
